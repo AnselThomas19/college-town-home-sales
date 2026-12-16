@@ -197,3 +197,29 @@ select, input[type="number"] {
   .vs { padding: 0; text-align: center; }
   .chart-box.tall { height: 560px; }
 }
+
+/* ===== Design round 1: typography, palette and section rhythm ===== */
+body { font-size: 16.5px; }
+h1, h2 { letter-spacing: -.015em; }
+.hero { padding: 72px 0 40px; background: linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%); border-bottom: 1px solid var(--border); }
+.hero h1 { font-size: clamp(2rem, 4.4vw, 3rem); font-weight: 700; }
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; margin-bottom: 14px; }
+.section { padding: 64px 0; }
+.section-head h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.section-head h2::after { content: ""; display: block; width: 44px; height: 3px; background: var(--accent); border-radius: 2px; margin-top: 12px; }
+.card { box-shadow: var(--shadow); padding: 24px; }
+.card-title { font-family: var(--font-body); font-weight: 600; font-size: 1.05rem; }
+.card-sub { font-size: .88rem; line-height: 1.5; }
+.kpi { box-shadow: var(--shadow); border-top: 3px solid var(--primary); }
+.kpi:first-child { border-top-color: var(--accent); }
+.kpi-label { text-transform: uppercase; letter-spacing: .06em; font-size: .72rem; font-weight: 600; }
+.kpi-value { font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.q { padding: 28px; margin-bottom: 28px; }
+.q-head { align-items: center; }
+.q-num { display: inline-grid; place-items: center; min-width: 44px; height: 30px; padding: 0 10px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-size: .85rem; font-family: var(--font-body); letter-spacing: .02em; }
+.q-head h3 { font-size: clamp(1.1rem, 2vw, 1.35rem); }
+.answer { font-size: 1.02rem; line-height: 1.65; color: var(--text); border-left: 3px solid var(--accent); padding: 4px 0 4px 14px; margin: 14px 0 20px; }
+.answer strong { color: var(--text); font-weight: 700; }
+.prose p { line-height: 1.7; }
+.prose h3 { font-size: 1.4rem; }
+.site-footer { background: var(--surface); }

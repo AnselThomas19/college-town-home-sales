@@ -487,7 +487,7 @@
       var m = L.circleMarker([p[0], p[1]], { radius: 6 + Math.sqrt(p[2]) / 6, weight: 2, fillOpacity: .75 }).addTo(map);
       m.bindTooltip('', { direction: 'top', offset: [0, -6] });
       m.on('click', function () {
-        if (S.city === c) { S.city = ''; } else { S.city = c; S.campus = CITY_UNI[c]; }
+        if (S.city === c) { S.city = ''; S.campus = ''; } else { S.city = c; S.campus = CITY_UNI[c]; }
         $('fCampus').value = S.campus; fillCityOptions(); refreshExplore();
       });
       m.on('keypress', function (e) { if (e.originalEvent.key === 'Enter') m.fire('click'); });
